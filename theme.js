@@ -1,0 +1,31 @@
+export const colors = {
+  primary: '#1d4ed8',
+  primaryDark: '#1e3a8a',
+  primarySoft: '#e8eefc',
+  black: '#0b1020',
+  surface: '#ffffff',
+  background: '#f3f5f9',
+  border: '#e2e7f0',
+  text: '#111827',
+  muted: '#64748b',
+  faint: '#94a3b8',
+  success: '#15803d',
+  successSoft: '#e7f6ec',
+  danger: '#c0392b',
+  dangerSoft: '#fbe9e7',
+  warning: '#b45309',
+  warningSoft: '#fdf1e2',
+};
+
+export const statusColors = {
+  pending:   { fg: '#b45309', bg: '#fdf1e2' },
+  confirmed: { fg: '#1d4ed8', bg: '#e8eefc' },
+  delivered: { fg: '#15803d', bg: '#e7f6ec' },
+  cancelled: { fg: '#c0392b', bg: '#fbe9e7' },
+  active:    { fg: '#15803d', bg: '#e7f6ec' },
+  inactive:  { fg: '#64748b', bg: '#eef1f5' },
+  disposed:  { fg: '#64748b', bg: '#eef1f5' },
+  damaged:   { fg: '#b45309', bg: '#fdf1e2' },
+  restored:  { fg: '#1d4ed8', bg: '#e8eefc' },
+  claimed:   { fg: '#15803d', bg: '#e7f6ec' },
+};

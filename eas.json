@@ -1,0 +1,27 @@
+{
+  "cli": {
+    "version": ">= 18.0.1",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": {
+        "EAS_PROJECT_ID": "b2f53615-0349-466a-a761-f687c35bfac7",
+        "EXPO_PUBLIC_API_BASE": "https://sialkotians.com",
+        "EXPO_PUBLIC_APP_NAME": "Distributor"
+      }
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
